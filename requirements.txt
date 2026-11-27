@@ -1,0 +1,8 @@
+# --- 1. aşama: ekran yakalama ve alan seçimi ---
+dxcam==0.0.5             # Windows Desktop Duplication ile hızlı ekran yakalama
+numpy
+opencv-python-headless   # (EasyOCR de bunu kullanır; "opencv-python" ile birlikte KURMAYIN)
+Pillow
+
+# --- Testler (isteğe bağlı) ---
+pytest
