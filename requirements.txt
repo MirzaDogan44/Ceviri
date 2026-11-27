@@ -4,5 +4,10 @@ numpy
 opencv-python-headless   # (EasyOCR de bunu kullanır; "opencv-python" ile birlikte KURMAYIN)
 Pillow
 
+# --- 2. aşama: OCR ---
+# ÖNEMLİ: PyTorch'u (CUDA destekli) bu dosyadan ÖNCE ayrıca kur (README'ye bak).
+# Yoksa easyocr, PyPI'daki işlemci (CPU) sürümünü kurar ve OCR yavaş çalışır.
+easyocr
+
 # --- Testler (isteğe bağlı) ---
 pytest

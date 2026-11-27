@@ -33,6 +33,12 @@ DEFAULTS: dict[str, Any] = {
     "change_ratio": 0.004,
     # Maskede bu orandan az yazı pikseli varsa alan "boş" sayılır.
     "min_text_ratio": 0.002,
+    # OCR motoru (şimdilik: "easyocr").
+    "ocr_engine": "easyocr",
+    # OCR ekran kartında çalışsın mı.
+    "ocr_gpu": True,
+    # Bu güvenin (0-1) altındaki OCR satırları yok sayılır.
+    "min_confidence": 0.3,
 }
 
 
